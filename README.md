@@ -55,20 +55,12 @@ Cardiovascular disease remains one of the leading causes of death worldwide. Ear
 
 ## Key Visualizations
 
-### Correlation Heatmap
-![Correlation Heatmap](images/correlation_heatmap.png)
-
-### PCA Scatter Plot
-![PCA Scatter Plot](images/pca_scatter.png)
-
-### ROC Curves
-![ROC Curves](images/roc_curves.png)
-
-### Confusion Matrices
-![Confusion Matrices](images/confusion_matrices.png)
-
-### Random Forest Feature Importance
-![Feature Importance](images/feature_importance.png)
+![Correlation Heatmap](fig4_correlation_heatmap_reversed.png)
+![Confusion Matrices](fig10_confusion_matrices.png)
+![ROC Curves](fig11_roc_curves.png)
+![Performance Comparison](fig13_performance_bar.png)
+![Feature Importance](fig6_feature_importance.png)
+![Wilcoxon Heatmap](fig15_wilcoxon_heatmap_custom.png)
 
 ---
 
